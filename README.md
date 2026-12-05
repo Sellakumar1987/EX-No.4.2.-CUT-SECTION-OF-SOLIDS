@@ -1,50 +1,66 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:26-10-26
 
-## AIM: 
-To create the solid model from given drawing and section the solid model
+## Aim
+To create a 3D solid model of a Goblet (Wine Glass) using the Revolved Boss/Base feature in SolidWorks and generate its detailed 2D orthographic and isometric drawing views with dimensions.
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
-2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+## System Requirements
+- Operating System: Windows 10 / 11 (64-bit)
+- Processor: Intel Core i5 / AMD Ryzen 5 or higher
+- RAM: 8 GB minimum (16 GB recommended)
+- Graphics: Dedicated GPU with OpenGL support (2 GB VRAM or higher)
+- Software: Dassault Systèmes SolidWorks
+
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+## Step1: Workspace & Sketch Setup
+- Select Part from the template dialog box and click OK.
+- Set the document units to MMGS (millimeter, gram, second) in the bottom-right status bar.
+- Select the F Launch SolidWorks and click File > New from the top menu bar.
+- front Plane from the FeatureManager design tree.
+- Click the Sketch icon on the CommandManager to open the 2D sketching environment.
+ draw the given sketch
+<img width="660" height="522" alt="Screenshot 2026-10-11 172836" src="https://github.com/user-attachments/assets/5e6c3ce7-25b6-422b-a47a-9eee7a18d91d" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+## Step2:Base & Stem Profile Creation
+- Select the Centerline tool and draw a vertical construction line passing through the origin.
+- Use the Line tool to draw a horizontal line to the right of the origin for the flat bottom of the base.
+- Draw a short vertical edge and a tapered curve inward to form the foot profile of the goblet.
+- Draw a vertical line upward to create the outer wall of the cylindrical stem.
+- Apply Smart Dimension to set the stem radius to 61.5 mm (diameter 123 mm) and base-to-neck height to 1564.43 mm.
+<img width="452" height="487" alt="Screenshot 2026-10-11 173044" src="https://github.com/user-attachments/assets/f84261a2-98cb-439c-99d1-90d016621598" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+## Step3: Bowl Profile & Dimensioning
+- Select the 3-Point Arc tool and draw the outer curve of the bowl starting from the top of the stem. 
+- Draw a short horizontal line inward at the top edge to define the rim thickness of 147.34 mm.
+- Draw the inner curve of the bowl using a second 3-Point Arc down to the vertical centerline to close the loop.
+- Use Smart Dimension to set the outer bowl radius to R2261 and the inner bowl radius to R2113.
+- Constrain the bowl height to 1977.36 mm and verify the total height is 3541.79 mm until the sketch turns black (fully defined).
+<img width="552" height="617" alt="Screenshot 2026-10-11 173106" src="https://github.com/user-attachments/assets/bc1e7c24-284e-49c9-9edd-9fb3441529b6" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+## Step4: 3D Revolve Modeling
+-  Exit the 2D sketch and switch to the Features tab on the CommandManager.
+-  Click the Revolved Boss/Base tool.
+-  Select the vertical Centerline as the Axis of Revolution.
+-  Set the revolution angle to 360° under the Direction 1 parameters.
+-  Click the green checkmark (OK) to generate the 3D solid goblet and save the part file.
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+## Step5: 2D Drawing Sheet & Detailing
+Click File > Make Drawing from Part/Assembly and select an A3 Landscape standard sheet format.
+Drag the Front View onto the right side and the Isometric View onto the left side from the View Palette.
+Select the Front View and set its display style to Hidden Lines Visible to display the internal bowl cavity.
+Use Smart Dimension to place all required heights, radii, and thickness dimensions on the Front View.
+Double-click the title block to enter exp 4.2 sketch and save the final drawing sheet.
 
 ## OUTPUT:
+<img width="1008" height="727" alt="Screenshot 2026-12-05 234626" src="https://github.com/user-attachments/assets/9b453d8d-8284-4caf-9493-38b75ba441ca" />
 
+ROSHINII MADHUBALA S
 
+26007010
 ## RESULT:
-Thus, the cut section for solid model is created.
+Thus, the 3D model and 2D dimensioned engineering drawing of the Goblet were successfully created using SolidWorks.
+
+
 
 
